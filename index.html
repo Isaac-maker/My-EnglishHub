@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F8FB">
+  <title>My English Hub</title>
+  <meta name="description" content="Verbos, phrasal verbs, modales y vocabularios temáticos inglés–español.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#F6F8FB; --card:#fff; --ink:#172033; --soft:#5B6579; --line:#E3E8F0; --accent:#2563EB; --tint:#EAF1FF; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { font-family:'Inter',system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.4; -webkit-font-smoothing:antialiased; }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 16px; }
+    header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding:20px 0 4px; }
+    h1 { font-size:1.3rem; font-weight:700; letter-spacing:-.01em; }
+    h1 span { color:var(--accent); }
+    #search { font:inherit; font-size:1rem; color:var(--ink); background:var(--card); border:1px solid var(--line); border-radius:10px; padding:9px 14px; width:260px; }
+    h2 { font-size:.8rem; font-weight:600; text-transform:uppercase; letter-spacing:.08em; color:var(--soft); margin:20px 0 10px; }
+    .grid { display:grid; gap:10px; grid-template-columns:repeat(4,minmax(0,1fr)); }
+    .grid.gram { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .item { display:flex; align-items:center; gap:10px; min-height:64px; padding:10px 12px; background:var(--card); border:1px solid var(--line); border-radius:12px; text-decoration:none; color:inherit; transition:border-color .15s, box-shadow .15s; }
+    .item:hover { border-color:var(--accent); box-shadow:0 4px 14px -6px rgba(37,99,235,.35); }
+    .item:focus-visible, #search:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+    .item[hidden], section[hidden] { display:none; }
+    .item.g { background:var(--tint); border-color:#D3E2FD; }
+    .icon { flex:none; width:38px; height:38px; display:grid; place-items:center; font-size:1.2rem; border-radius:10px; background:var(--tint); }
+    .g .icon { background:#fff; }
+    .text { min-width:0; }
+    strong { display:block; font-size:.93rem; font-weight:600; }
+    small { display:block; font-size:.8rem; color:var(--soft); margin-top:1px; }
+    #empty { margin-top:24px; color:var(--soft); }
+    footer { padding:28px 0 20px; text-align:center; font-size:.85rem; color:var(--soft); }
+    footer a { color:var(--accent); font-weight:600; text-decoration:none; }
+    @media (max-width:900px) { .grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+    @media (max-width:640px) {
+      #search { width:100%; }
+      .grid, .grid.gram { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+      .grid.gram { grid-template-columns:repeat(3,minmax(0,1fr)); }
+      .item { flex-direction:column; justify-content:center; text-align:center; gap:6px; padding:10px 6px; }
+      strong { font-size:.85rem; }
+      small { font-size:.74rem; }
+      .gram small { display:none; }
+    }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .item { transition:none; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>My English <span>Hub</span></h1>
+      <input id="search" type="search" placeholder="Buscar tema…" aria-label="Buscar tema">
+    </header>
+
+    <main>
+    <section id="gramatica">
+      <h2>Gramática</h2>
+      <div class="grid gram">
+      <a class="item g" href="https://isaac-maker.github.io/Verbs/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">📖</span>
+        <span class="text"><strong>Verbos</strong><small>Significados y tiempos</small></span>
+      </a>
+      <a class="item g" href="https://isaac-maker.github.io/Phrasal-Verbs-Separable-Non-separable-EN-ES-/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🧩</span>
+        <span class="text"><strong>Phrasal Verbs</strong><small>Separables e inseparables</small></span>
+      </a>
+      <a class="item g" href="https://isaac-maker.github.io/Modales/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">💬</span>
+        <span class="text"><strong>Modal Verbs</strong><small>Can, must, should y más</small></span>
+      </a>
+      </div>
+    </section>
+
+    <section id="vocabularios">
+      <h2>Vocabularios</h2>
+      <div class="grid">
+      <a class="item v" href="https://isaac-maker.github.io/Urban-Living/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🏘️</span>
+        <span class="text"><strong>Urban Living</strong><small>Vida urbana</small></span>
+      </a>
+      <a class="item v" href="https://isaac-maker.github.io/University-Life/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🎓</span>
+        <span class="text"><strong>University Life</strong><small>Vida universitaria</small></span>
+      </a>
+      <a class="item v" href="https://isaac-maker.github.io/Local-Organic-Lifestyle/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🍓</span>
+        <span class="text"><strong>Local &amp; Organic</strong><small>Vida local y orgánica</small></span>
+      </a>
+      <a class="item v" href="https://isaac-maker.github.io/Urban-Dinning/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🍷</span>
+        <span class="text"><strong>Urban Dining</strong><small>Restaurantes y salidas</small></span>
+      </a>
+      <a class="item v" href="https://isaac-maker.github.io/Fitness-Mental-Health-Vocabulario-Ingl-s-Espa-ol/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🏋️</span>
+        <span class="text"><strong>Fitness &amp; Mental Health</strong><small>Ejercicio y bienestar</small></span>
+      </a>
+      <a class="item v" href="https://isaac-maker.github.io/Gas-station-vs-charging-station/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">⛽</span>
+        <span class="text"><strong>Gas vs Charging Station</strong><small>Combustible y carga</small></span>
+      </a>
+      <a class="item v" href="https://isaac-maker.github.io/The-Smart-City-Vocabulario-EN-ES-/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🏙️</span>
+        <span class="text"><strong>The Smart City</strong><small>Ciudad inteligente</small></span>
+      </a>
+      <a class="item v" href="https://isaac-maker.github.io/Home-Office-Vocabulary---Vocabulario/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🏠</span>
+        <span class="text"><strong>Home Office</strong><small>Oficina en casa</small></span>
+      </a>
+      <a class="item v" href="https://isaac-maker.github.io/Remote-Work-Coworking-Vocabulario-Ingl-s-Espa-ol/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">💻</span>
+        <span class="text"><strong>Remote Work &amp; Coworking</strong><small>Trabajo remoto</small></span>
+      </a>
+      <a class="item v" href="https://isaac-maker.github.io/Modern-Medicine/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🩺</span>
+        <span class="text"><strong>Modern Medicine</strong><small>Medicina moderna</small></span>
+      </a>
+      <a class="item v" href="https://isaac-maker.github.io/digital_connections_vocab/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">📱</span>
+        <span class="text"><strong>Digital Connections</strong><small>Conexiones digitales</small></span>
+      </a>
+      <a class="item v" href="https://isaac-maker.github.io/Consumer-Culture---Vocabulario/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🛍️</span>
+        <span class="text"><strong>Consumer Culture</strong><small>Cultura del consumo</small></span>
+      </a>
+      <a class="item v" href="https://isaac-maker.github.io/Outdoor-Lifestyle/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🏕️</span>
+        <span class="text"><strong>Outdoor Lifestyle</strong><small>Vida al aire libre</small></span>
+      </a>
+      <a class="item v" href="https://isaac-maker.github.io/Community-Engagement/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🤝</span>
+        <span class="text"><strong>Community Engagement</strong><small>Participación comunitaria</small></span>
+      </a>
+      </div>
+    </section>
+    <p id="empty" hidden>No se encontró ningún tema.</p>
+    </main>
+
+    <footer>Created by <a href="https://github.com/Isaac-maker" target="_blank" rel="noopener">Isaac-maker</a></footer>
+  </div>
+
+  <script>
+    const norm = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    document.getElementById('search').addEventListener('input', e => {
+      const q = norm(e.target.value.trim());
+      let total = 0;
+      document.querySelectorAll('section').forEach(sec => {
+        let shown = 0;
+        sec.querySelectorAll('.item').forEach(a => {
+          a.hidden = !norm(a.textContent).includes(q);
+          if (!a.hidden) shown++;
+        });
+        sec.hidden = !shown;
+        total += shown;
+      });
+      document.getElementById('empty').hidden = total > 0;
+    });
+  </script>
+</body>
+</html>
